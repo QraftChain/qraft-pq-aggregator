@@ -72,3 +72,8 @@ Root actions (signed message: `QRAFT_PQ_AGG_V1 | program | vault | network | non
 | 4 | CloseTokenAccount |
 | 5 | BumpNonce |
 
+## License
+
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
+
+Copyright 2026 QRAFT.
